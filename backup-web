@@ -1,0 +1,22 @@
+#!/bin/bash
+
+
+echo "Enter backup file name:"
+read filename
+
+
+DATE=$(date +%Y-%m-%d_%H%M%S)
+
+
+mkdir -p "$HOME/Backup"
+
+
+tar -czf "$HOME/Backup/${filename}_${DATE}.tar.gz" -C /var/www/html .
+
+if [ $? -eq 0 ]
+then
+    echo "Success: Backup completed!"
+    echo "Your Backup file: $HOME/Backup/${filename}_${DATE}.tar.gz"
+else
+    echo "Error: Backup failed!"
+fi

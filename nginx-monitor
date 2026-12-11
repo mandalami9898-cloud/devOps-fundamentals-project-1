@@ -1,0 +1,21 @@
+#!/bin/bash
+
+
+echo ""
+
+#checking nginx service status
+systemctl status nginx
+
+if systemctl is-active --quiet nginx
+then 
+echo " nginx is running "
+
+else 
+ echo "nginx is stopped. restarting"
+systemctl restart nginx
+
+echo "nginx restarted successfully"
+
+fi
+
+echo ""

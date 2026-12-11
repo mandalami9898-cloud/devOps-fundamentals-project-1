@@ -1,0 +1,33 @@
+date:Thu Dec 10 06:35:04 UTC 2026
+------------------
+*****log monitorning start******
+1
+2026-12-10T06:22:14.844804+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-10T06:24:42.752027+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-10T06:26:15.263164+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-10T06:35:04.102704+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2
+2026-12-10T06:22:14.851768+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-10T06:24:42.761581+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-10T06:26:15.272574+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-10T06:35:04.111329+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+3
+Dec 10 02:04:45 ubuntu kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 10 03:43:40 ip-10-0-0-117 sshd-session[8946]: error: mm_reap: child terminated by signal 15
+-- Boot d94a5be0c2eb41159337fa0c4ab021cc --
+Dec 10 05:01:49 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 10 06:27:38 ip-10-0-0-117 sshd-session[977]: error: mm_reap: child terminated by signal 15
+-- Boot a9617d9c9b5d4bbd9c2ba79baf26833e --
+Dec 10 06:33:22 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+4
+Dec 10 06:33:22 ip-10-0-0-117 kernel: ena 0000:00:05.0: LLQ is not supported Fallback to host mode policy.
+Dec 10 06:33:23 ip-10-0-0-117 (udev-worker)[342]: ens5: Could not set WakeOnLan to off, ignoring: Operation not supported
+Dec 10 06:33:23 ip-10-0-0-117 kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+Dec 10 06:33:25 ip-10-0-0-117 (acpid)[582]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 10 06:33:25 ip-10-0-0-117 (cron)[586]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 10 06:33:26 ip-10-0-0-117 (irqbalance)[596]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 10 06:33:27 ip-10-0-0-117 kernel: nvme nvme0: using unchecked data buffer
+Dec 10 06:33:32 ip-10-0-0-117 chronyd[702]: System clock wrong by 1.274238 seconds
+Dec 10 06:33:33 ip-10-0-0-117 chronyd[702]: System clock was stepped by 1.274238 seconds
+Dec 10 06:33:37 ip-10-0-0-117 kernel: kauditd_printk_skb: 172 callbacks suppressed
+******log monitorning completed*****
