@@ -31,3 +31,48 @@ Dec 10 06:33:32 ip-10-0-0-117 chronyd[702]: System clock wrong by 1.274238 secon
 Dec 10 06:33:33 ip-10-0-0-117 chronyd[702]: System clock was stepped by 1.274238 seconds
 Dec 10 06:33:37 ip-10-0-0-117 kernel: kauditd_printk_skb: 172 callbacks suppressed
 ******log monitorning completed*****
+date:Sat Dec 12 00:08:42 UTC 2026
+------------------
+*****log monitorning start******
+1
+2026-12-10T06:22:14.844804+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-10T06:24:42.752027+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-10T06:26:15.263164+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-10T06:35:04.102704+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-11T04:56:56.099458+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2026-12-12T00:08:42.126755+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu/devOps-fundamentals-project ; USER=root ; COMMAND=/usr/bin/grep failed password /var/log/auth.log
+2
+2026-12-10T06:22:14.851768+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-10T06:24:42.761581+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-10T06:26:15.272574+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-10T06:35:04.111329+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-11T04:56:56.111385+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+2026-12-12T00:08:42.135599+00:00 ip-10-0-0-117 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu/devOps-fundamentals-project ; USER=root ; COMMAND=/usr/bin/grep accepted password /var/log/auth.log
+3
+Dec 10 11:24:46 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+-- Boot c2a31afebaf4477daca02da3371d10fc --
+Dec 11 03:50:51 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+-- Boot 2703aecddd58497da86c3eacf63266f4 --
+Dec 11 04:29:55 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 11 05:04:36 ip-10-0-0-117 sshd-session[957]: error: mm_reap: child terminated by signal 15
+-- Boot 0acf72d560bb4471acf05382c66bc145 --
+Dec 11 05:39:28 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 11 07:14:12 ip-10-0-0-117 sshd-session[3868]: error: Protocol major versions differ: 2 vs. 1
+-- Boot 660b9c4c4cd248a6b50fc60a300c27e8 --
+Dec 11 08:47:34 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 11 12:44:47 ip-10-0-0-117 sshd-session[2573]: error: maximum authentication attempts exceeded for root from 109.109.42.21 port 40962 ssh2 [preauth]
+Dec 11 14:38:43 ip-10-0-0-117 sshd-session[4055]: error: mm_reap: child terminated by signal 15
+-- Boot 4c779fa6443c4850b2a38ad84d14208d --
+Dec 11 14:46:00 ip-10-0-0-117 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+4
+Dec 11 15:54:02 ip-10-0-0-117 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 5 times, consider switching to WQ_UNBOUND
+Dec 11 16:19:00 ip-10-0-0-117 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+Dec 11 16:55:00 ip-10-0-0-117 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 11 times, consider switching to WQ_UNBOUND
+Dec 11 17:55:01 ip-10-0-0-117 kernel: workqueue: psi_avgs_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Dec 11 18:43:01 ip-10-0-0-117 kernel: workqueue: psi_avgs_work hogged CPU for >10000us 5 times, consider switching to WQ_UNBOUND
+Dec 11 18:53:37 ip-10-0-0-117 irqbalance[608]: Cannot change IRQ 25 affinity: Permission denied
+Dec 11 18:53:37 ip-10-0-0-117 irqbalance[608]: IRQ 25 affinity is now unmanaged
+Dec 11 19:42:00 ip-10-0-0-117 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 19 times, consider switching to WQ_UNBOUND
+Dec 11 20:43:00 ip-10-0-0-117 kernel: workqueue: psi_avgs_work hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+Dec 11 22:42:01 ip-10-0-0-117 kernel: workqueue: psi_avgs_work hogged CPU for >10000us 11 times, consider switching to WQ_UNBOUND
+******log monitorning completed*****
