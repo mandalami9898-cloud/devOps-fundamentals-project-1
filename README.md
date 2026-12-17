@@ -43,7 +43,7 @@ After connecting to the Ubuntu server, I updated the system and installed the re
 The following packages were installed:
 
 - Git
-- Apache
+- Nginx
 - Curl
 - Vim
 
@@ -60,9 +60,9 @@ During this project, I used the following Linux and Git commands.
 | `sudo apt update` | Updates package information |
 | `sudo apt upgrade -y` | Upgrades installed packages |
 | `sudo apt install git` | Installs Git |
-| `sudo apt install apache2` | Installs Apache |
-| `sudo systemctl status apache2` | Checks Apache status |
-| `sudo systemctl restart apache2` | Restarts Apache |
+| `sudo apt install Nginx` | Installs Nginx |
+| `sudo systemctl status Nginx` | Checks Nginx status |
+| `sudo systemctl restart Nginx` | Restarts Nginx |
 | `ls` | Lists files and folders |
 | `pwd` | Shows current directory |
 | `mkdir` | Creates a directory |
@@ -104,7 +104,7 @@ The website contains:
 - Current Date
 - Message: Hosted on AWS Ubuntu Server
 
-I deployed the website using the Apache web server and checked it using the EC2 Public IP address.
+I deployed the website using the Nginx web server and checked it using the EC2 Public IP address.
 
 ## 7. Bash Automation Scripts
 
@@ -121,11 +121,11 @@ This script displays basic server information:
 - Running Processes
 - Server Uptime
 
-### Script 2: Apache Service Monitor
+### Script 2: Nginx Service Monitor
 
 This script checks the Apache service status.
 
-If Apache is stopped, the script attempts to restart the service and displays a message.
+If Nginx is stopped, the script attempts to restart the service and displays a message.
 
 ### Script 3: Website Backup
 
@@ -152,7 +152,7 @@ Through this project, I learned:
 - Basic AWS infrastructure setup.
 - Ubuntu server configuration.
 - Installing and managing Linux packages.
-- Deploying a website using Apache.
+- Deploying a website using Nginx.
 - Creating and running Bash scripts.
 - Basic Linux log monitoring.
 - Using Git and GitHub for version control.
