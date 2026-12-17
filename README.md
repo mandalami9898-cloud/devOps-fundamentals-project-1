@@ -17,7 +17,7 @@ In this project, I created an AWS environment, configured an Ubuntu server, depl
 - Ubuntu Linux
 - Git
 - GitHub
-- Apache Web Server
+- Nginx Web Server
 - HTML and CSS
 - Bash Scripting
 
